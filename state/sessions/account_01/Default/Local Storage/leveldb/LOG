@@ -1,6 +1,3 @@
-2026/12/03-17:54:08.380 e60 Reusing MANIFEST /home/runner/work/asp-bot/asp-bot/state/sessions/account_01/Default/Local Storage/leveldb/MANIFEST-000001
-2026/12/03-17:54:08.381 e60 Recovering log #193
-2026/12/03-17:54:08.381 e60 Reusing old log /home/runner/work/asp-bot/asp-bot/state/sessions/account_01/Default/Local Storage/leveldb/000193.log 
-2026/12/03-18:13:36.512 e64 Level-0 table #196: started
-2026/12/03-18:13:36.513 e64 Level-0 table #196: 8233 bytes OK
-2026/12/03-18:13:36.514 e64 Delete type=0 #193
+2026/12/04-13:08:30.551 d98 Reusing MANIFEST /home/runner/work/asp-bot/asp-bot/state/sessions/account_01/Default/Local Storage/leveldb/MANIFEST-000001
+2026/12/04-13:08:30.552 d98 Recovering log #195
+2026/12/04-13:08:30.552 d98 Reusing old log /home/runner/work/asp-bot/asp-bot/state/sessions/account_01/Default/Local Storage/leveldb/000195.log 

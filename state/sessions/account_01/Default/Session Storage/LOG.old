@@ -1,3 +1,6 @@
-2026/12/05-16:51:33.534 d7d Reusing MANIFEST /home/runner/work/asp-bot/asp-bot/state/sessions/account_01/Default/Session Storage/MANIFEST-000001
-2026/12/05-16:51:33.534 d7d Recovering log #39
-2026/12/05-16:51:33.535 d7d Reusing old log /home/runner/work/asp-bot/asp-bot/state/sessions/account_01/Default/Session Storage/000039.log 
+2026/12/06-06:08:16.134 1046 Reusing MANIFEST /home/runner/work/asp-bot/asp-bot/state/sessions/account_01/Default/Session Storage/MANIFEST-000001
+2026/12/06-06:08:16.138 1046 Recovering log #39
+2026/12/06-06:08:16.139 1046 Reusing old log /home/runner/work/asp-bot/asp-bot/state/sessions/account_01/Default/Session Storage/000039.log 
+2026/12/06-06:16:23.514 104a Level-0 table #43: started
+2026/12/06-06:16:23.516 104a Level-0 table #43: 8980 bytes OK
+2026/12/06-06:16:23.517 104a Delete type=0 #39

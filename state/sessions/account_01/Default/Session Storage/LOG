@@ -1,3 +1,15 @@
-2026/12/18-20:21:13.544 e1f Reusing MANIFEST /home/runner/work/asp-bot/asp-bot/state/sessions/account_01/Default/Session Storage/MANIFEST-000001
-2026/12/18-20:21:13.547 e1f Recovering log #42
-2026/12/18-20:21:13.547 e1f Reusing old log /home/runner/work/asp-bot/asp-bot/state/sessions/account_01/Default/Session Storage/000042.log 
+2026/12/19-04:08:01.368 d4b Reusing MANIFEST /home/runner/work/asp-bot/asp-bot/state/sessions/account_01/Default/Session Storage/MANIFEST-000001
+2026/12/19-04:08:01.372 d4b Recovering log #42
+2026/12/19-04:08:01.372 d4b Reusing old log /home/runner/work/asp-bot/asp-bot/state/sessions/account_01/Default/Session Storage/000042.log 
+2026/12/19-04:22:35.952 d4f Level-0 table #46: started
+2026/12/19-04:22:35.953 d4f Level-0 table #46: 9016 bytes OK
+2026/12/19-04:22:35.953 d4f Delete type=0 #42
+2026/12/19-04:22:35.954 d4f Compacting 4@0 + 1@1 files
+2026/12/19-04:22:35.990 d4f Generated table #47@0: 5476 keys, 84887 bytes
+2026/12/19-04:22:35.991 d4f Compacted 4@0 + 1@1 files => 84887 bytes
+2026/12/19-04:22:35.991 d4f compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/12/19-04:22:35.991 d4f Delete type=2 #34
+2026/12/19-04:22:35.991 d4f Delete type=2 #37
+2026/12/19-04:22:35.991 d4f Delete type=2 #40
+2026/12/19-04:22:35.992 d4f Delete type=2 #46
+2026/12/19-04:22:35.992 d4f Delete type=2 #43

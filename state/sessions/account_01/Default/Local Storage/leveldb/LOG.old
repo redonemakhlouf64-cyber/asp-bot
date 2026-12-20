@@ -1,15 +1,3 @@
-2026/12/19-18:45:30.871 ec8 Reusing MANIFEST /home/runner/work/asp-bot/asp-bot/state/sessions/account_01/Default/Local Storage/leveldb/MANIFEST-000001
-2026/12/19-18:45:30.872 ec8 Recovering log #211
-2026/12/19-18:45:30.873 ec8 Reusing old log /home/runner/work/asp-bot/asp-bot/state/sessions/account_01/Default/Local Storage/leveldb/000211.log 
-2026/12/19-18:57:56.279 ecc Level-0 table #215: started
-2026/12/19-18:57:56.280 ecc Level-0 table #215: 8225 bytes OK
-2026/12/19-18:57:56.281 ecc Delete type=0 #211
-2026/12/19-18:57:56.282 ecc Compacting 4@0 + 1@1 files
-2026/12/19-18:57:56.287 ecc Generated table #216@0: 10810 keys, 189019 bytes
-2026/12/19-18:57:56.287 ecc Compacted 4@0 + 1@1 files => 189019 bytes
-2026/12/19-18:57:56.287 ecc compacted to: files[ 0 1 1 0 0 0 0 ]
-2026/12/19-18:57:56.288 ecc Delete type=2 #209
-2026/12/19-18:57:56.288 ecc Delete type=2 #203
-2026/12/19-18:57:56.288 ecc Delete type=2 #215
-2026/12/19-18:57:56.288 ecc Delete type=2 #212
-2026/12/19-18:57:56.288 ecc Delete type=2 #206
+2026/12/19-19:35:24.994 d46 Reusing MANIFEST /home/runner/work/asp-bot/asp-bot/state/sessions/account_01/Default/Local Storage/leveldb/MANIFEST-000001
+2026/12/19-19:35:25.000 d46 Recovering log #214
+2026/12/19-19:35:25.000 d46 Reusing old log /home/runner/work/asp-bot/asp-bot/state/sessions/account_01/Default/Local Storage/leveldb/000214.log 

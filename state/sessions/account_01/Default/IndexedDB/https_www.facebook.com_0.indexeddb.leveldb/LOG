@@ -1,3 +1,3 @@
-2026/12/23-15:34:36.524 df5 Reusing MANIFEST /home/runner/work/asp-bot/asp-bot/state/sessions/account_01/Default/IndexedDB/https_www.facebook.com_0.indexeddb.leveldb/MANIFEST-000001
-2026/12/23-15:34:36.525 df5 Recovering log #3
-2026/12/23-15:34:36.525 df5 Reusing old log /home/runner/work/asp-bot/asp-bot/state/sessions/account_01/Default/IndexedDB/https_www.facebook.com_0.indexeddb.leveldb/000003.log 
+2026/12/23-21:07:08.240 df3 Reusing MANIFEST /home/runner/work/asp-bot/asp-bot/state/sessions/account_01/Default/IndexedDB/https_www.facebook.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/12/23-21:07:08.240 df3 Recovering log #3
+2026/12/23-21:07:08.241 df3 Reusing old log /home/runner/work/asp-bot/asp-bot/state/sessions/account_01/Default/IndexedDB/https_www.facebook.com_0.indexeddb.leveldb/000003.log 

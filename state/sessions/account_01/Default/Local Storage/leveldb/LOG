@@ -1,3 +1,14 @@
-2026/12/25-21:09:25.418 e33 Reusing MANIFEST /home/runner/work/asp-bot/asp-bot/state/sessions/account_01/Default/Local Storage/leveldb/MANIFEST-000001
-2026/12/25-21:09:25.419 e33 Recovering log #224
-2026/12/25-21:09:25.420 e33 Reusing old log /home/runner/work/asp-bot/asp-bot/state/sessions/account_01/Default/Local Storage/leveldb/000224.log 
+2026/12/26-04:51:34.126 e55 Reusing MANIFEST /home/runner/work/asp-bot/asp-bot/state/sessions/account_01/Default/Local Storage/leveldb/MANIFEST-000001
+2026/12/26-04:51:34.127 e55 Recovering log #224
+2026/12/26-04:51:34.127 e55 Level-0 table #227: started
+2026/12/26-04:51:34.129 e55 Level-0 table #227: 8209 bytes OK
+2026/12/26-04:51:34.131 e55 Delete type=0 #224
+2026/12/26-04:51:34.131 e59 Compacting 4@0 + 1@1 files
+2026/12/26-04:51:34.169 e59 Generated table #229@0: 11458 keys, 200286 bytes
+2026/12/26-04:51:34.169 e59 Compacted 4@0 + 1@1 files => 200286 bytes
+2026/12/26-04:51:34.170 e59 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/12/26-04:51:34.170 e59 Delete type=2 #219
+2026/12/26-04:51:34.170 e59 Delete type=2 #225
+2026/12/26-04:51:34.170 e59 Delete type=2 #222
+2026/12/26-04:51:34.170 e59 Delete type=2 #227
+2026/12/26-04:51:34.170 e59 Delete type=2 #216

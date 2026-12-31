@@ -1,3 +1,14 @@
-2026/12/31-05:26:36.725 e7b Reusing MANIFEST /home/runner/work/asp-bot/asp-bot/state/sessions/account_01/Default/shared_proto_db/MANIFEST-000001
-2026/12/31-05:26:36.725 e7b Recovering log #42
-2026/12/31-05:26:36.726 e7b Reusing old log /home/runner/work/asp-bot/asp-bot/state/sessions/account_01/Default/shared_proto_db/000042.log 
+2026/12/31-16:02:13.762 dff Recovering log #42
+2026/12/31-16:02:13.763 dff Level-0 table #45: started
+2026/12/31-16:02:13.763 dff Level-0 table #45: 31046 bytes OK
+2026/12/31-16:02:13.765 dff Delete type=0 #42
+2026/12/31-16:02:13.765 dff Delete type=3 #1
+2026/12/31-16:02:13.766 dff Compacting 4@0 + 1@1 files
+2026/12/31-16:02:13.768 dff Generated table #47@0: 3086 keys, 56572 bytes
+2026/12/31-16:02:13.768 dff Compacted 4@0 + 1@1 files => 56572 bytes
+2026/12/31-16:02:13.769 dff compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/12/31-16:02:13.769 dff Delete type=2 #43
+2026/12/31-16:02:13.769 dff Delete type=2 #34
+2026/12/31-16:02:13.769 dff Delete type=2 #45
+2026/12/31-16:02:13.769 dff Delete type=2 #37
+2026/12/31-16:02:13.769 dff Delete type=2 #40

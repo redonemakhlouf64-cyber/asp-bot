@@ -1,3 +1,5 @@
-2026/12/31-05:26:35.114 e83 Reusing MANIFEST /home/runner/work/asp-bot/asp-bot/state/sessions/account_01/Default/Site Characteristics Database/MANIFEST-000001
-2026/12/31-05:26:35.114 e83 Recovering log #3
-2026/12/31-05:26:35.114 e83 Reusing old log /home/runner/work/asp-bot/asp-bot/state/sessions/account_01/Default/Site Characteristics Database/000003.log 
+2026/12/31-16:02:05.752 e09 Recovering log #3
+2026/12/31-16:02:05.752 e09 Level-0 table #3: started
+2026/12/31-16:02:05.752 e09 Level-0 table #3: 4314 bytes OK
+2026/12/31-16:02:05.753 e09 Delete type=3 #1
+2026/12/31-16:02:05.753 e09 Delete type=0 #3

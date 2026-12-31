@@ -1,3 +1,5 @@
-2026/12/31-05:26:38.258 ea4 Reusing MANIFEST /home/runner/work/asp-bot/asp-bot/state/sessions/account_01/Default/Session Storage/MANIFEST-000001
-2026/12/31-05:26:38.259 ea4 Recovering log #49
-2026/12/31-05:26:38.259 ea4 Reusing old log /home/runner/work/asp-bot/asp-bot/state/sessions/account_01/Default/Session Storage/000049.log 
+2026/12/31-16:02:17.976 e2d Recovering log #49
+2026/12/31-16:02:17.976 e2d Level-0 table #52: started
+2026/12/31-16:02:17.978 e2d Level-0 table #52: 4615 bytes OK
+2026/12/31-16:02:17.983 e2d Delete type=3 #1
+2026/12/31-16:02:17.983 e2d Delete type=0 #49

@@ -1,3 +1,5 @@
-2026/12/31-05:26:37.316 e77 Reusing MANIFEST /home/runner/work/asp-bot/asp-bot/state/sessions/account_01/Default/Extension State/MANIFEST-000001
-2026/12/31-05:26:37.317 e77 Recovering log #3
-2026/12/31-05:26:37.317 e77 Reusing old log /home/runner/work/asp-bot/asp-bot/state/sessions/account_01/Default/Extension State/000003.log 
+2026/12/31-16:02:15.910 dfb Recovering log #3
+2026/12/31-16:02:15.910 dfb Level-0 table #3: started
+2026/12/31-16:02:15.910 dfb Level-0 table #3: 0 bytes OK
+2026/12/31-16:02:15.912 dfb Delete type=3 #1
+2026/12/31-16:02:15.912 dfb Delete type=0 #3

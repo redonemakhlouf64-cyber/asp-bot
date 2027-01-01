@@ -1,3 +1,5 @@
-2026/12/31-05:26:38.930 e77 Reusing MANIFEST /home/runner/work/asp-bot/asp-bot/state/sessions/account_01/Default/IndexedDB/https_www.facebook.com_0.indexeddb.leveldb/MANIFEST-000001
-2026/12/31-05:26:38.930 e77 Recovering log #3
-2026/12/31-05:26:38.930 e77 Reusing old log /home/runner/work/asp-bot/asp-bot/state/sessions/account_01/Default/IndexedDB/https_www.facebook.com_0.indexeddb.leveldb/000003.log 
+2026/12/31-16:02:20.553 dfb Recovering log #3
+2026/12/31-16:02:20.554 dfb Level-0 table #3: started
+2026/12/31-16:02:20.555 dfb Level-0 table #3: 819 bytes OK
+2026/12/31-16:02:20.556 dfb Delete type=3 #1
+2026/12/31-16:02:20.556 dfb Delete type=0 #3

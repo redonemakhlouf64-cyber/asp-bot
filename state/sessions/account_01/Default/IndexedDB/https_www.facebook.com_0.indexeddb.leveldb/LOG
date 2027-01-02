@@ -1,5 +1,5 @@
-2027/01/02-05:05:08.708 d1e Recovering log #10
-2027/01/02-05:05:08.708 d1e Level-0 table #12: started
-2027/01/02-05:05:08.708 d1e Level-0 table #12: 0 bytes OK
-2027/01/02-05:05:08.713 d1e Delete type=0 #10
-2027/01/02-05:05:08.713 d1e Delete type=3 #8
+2027/01/02-15:09:06.681 d6c Recovering log #13
+2027/01/02-15:09:06.681 d6c Level-0 table #15: started
+2027/01/02-15:09:06.681 d6c Level-0 table #15: 0 bytes OK
+2027/01/02-15:09:06.683 d6c Delete type=0 #13
+2027/01/02-15:09:06.683 d6c Delete type=3 #11

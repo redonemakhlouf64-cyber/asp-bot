@@ -1,5 +1,13 @@
-2027/01/01-16:25:17.499 d2f Recovering log #7
-2027/01/01-16:25:17.499 d2f Level-0 table #9: started
-2027/01/01-16:25:17.500 d2f Level-0 table #9: 162 bytes OK
-2027/01/01-16:25:17.501 d2f Delete type=3 #5
-2027/01/01-16:25:17.501 d2f Delete type=0 #7
+2027/01/02-05:05:04.601 d2c Recovering log #10
+2027/01/02-05:05:04.601 d2c Level-0 table #12: started
+2027/01/02-05:05:04.615 d2c Level-0 table #12: 162 bytes OK
+2027/01/02-05:05:04.617 d2c Delete type=0 #10
+2027/01/02-05:05:04.617 d2c Delete type=3 #8
+2027/01/02-05:05:04.617 d1e Compacting 4@0 + 0@1 files
+2027/01/02-05:05:04.625 d1e Generated table #14@0: 2 keys, 191 bytes
+2027/01/02-05:05:04.625 d1e Compacted 4@0 + 0@1 files => 191 bytes
+2027/01/02-05:05:04.625 d1e compacted to: files[ 0 1 0 0 0 0 0 ]
+2027/01/02-05:05:04.625 d1e Delete type=2 #12
+2027/01/02-05:05:04.625 d1e Delete type=2 #6
+2027/01/02-05:05:04.625 d1e Delete type=2 #9
+2027/01/02-05:05:04.625 d1e Delete type=2 #3

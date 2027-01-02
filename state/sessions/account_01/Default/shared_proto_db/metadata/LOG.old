@@ -1,5 +1,5 @@
-2027/01/01-05:40:42.930 d9d Recovering log #4
-2027/01/01-05:40:42.930 d9d Level-0 table #6: started
-2027/01/01-05:40:42.931 d9d Level-0 table #6: 124 bytes OK
-2027/01/01-05:40:42.933 d9d Delete type=0 #4
-2027/01/01-05:40:42.933 d9d Delete type=3 #2
+2027/01/01-16:25:17.705 d2f Recovering log #7
+2027/01/01-16:25:17.705 d2f Level-0 table #9: started
+2027/01/01-16:25:17.706 d2f Level-0 table #9: 124 bytes OK
+2027/01/01-16:25:17.707 d2f Delete type=3 #5
+2027/01/01-16:25:17.707 d2f Delete type=0 #7

@@ -1,5 +1,5 @@
-2027/01/01-05:40:42.751 dc6 Recovering log #241
-2027/01/01-05:40:42.751 dc6 Level-0 table #244: started
-2027/01/01-05:40:42.752 dc6 Level-0 table #244: 2008 bytes OK
-2027/01/01-05:40:42.754 dc6 Delete type=3 #239
-2027/01/01-05:40:42.754 dc6 Delete type=0 #241
+2027/01/01-16:25:17.497 d58 Recovering log #245
+2027/01/01-16:25:17.497 d58 Level-0 table #247: started
+2027/01/01-16:25:17.497 d58 Level-0 table #247: 1995 bytes OK
+2027/01/01-16:25:17.500 d58 Delete type=0 #245
+2027/01/01-16:25:17.500 d58 Delete type=3 #243

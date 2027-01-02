@@ -1,5 +1,5 @@
-2027/01/01-16:25:17.497 d58 Recovering log #245
-2027/01/01-16:25:17.497 d58 Level-0 table #247: started
-2027/01/01-16:25:17.497 d58 Level-0 table #247: 1995 bytes OK
-2027/01/01-16:25:17.500 d58 Delete type=0 #245
-2027/01/01-16:25:17.500 d58 Delete type=3 #243
+2027/01/02-05:05:04.555 d4b Recovering log #248
+2027/01/02-05:05:04.555 d4b Level-0 table #250: started
+2027/01/02-05:05:04.556 d4b Level-0 table #250: 1979 bytes OK
+2027/01/02-05:05:04.558 d4b Delete type=0 #248
+2027/01/02-05:05:04.558 d4b Delete type=3 #246
